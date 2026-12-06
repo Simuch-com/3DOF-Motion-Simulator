@@ -1,0 +1,16 @@
+Project Background
+About 5 years ago, I started paying attention to information about racing simulator motion platforms and some open-source technical solutions, and tried to build my own. During this process, I found that I encountered many bottlenecks when using existing DIY solutions. Because I work in software development, mainly in the Internet of Things (IoT) field, I thought about whether I could integrate the servo motor control process I often used in client projects into the motion platform.
+
+So I started testing this process. I bought a set of servo motors and drivers, and then developed a custom control board specifically for these three motors. Its main functions are:
+
+High-Speed Communication: Realize high-speed RS485 communication to the control board.
+
+Single-Frame Broadcasting: Send the target positions of 3 servo motors simultaneously in a single Modbus data frame. If not done this way—but instead sending data for the 3 motors separately—the platform as a whole would need 3 frames to complete one action, greatly reducing communication efficiency.
+
+S-Curve Smoothing: Integrate an "S" acceleration/deceleration algorithm in the PCB firmware, which acts as a buffer and smoothing effect during start and stop periods.
+
+What's more important is collecting game telemetry data as a data source, and sorting and washing out this data. This process was very agonizing, because the data fields, environmental coordinate systems, and G-force feedback methods for each game series are all different. There is very little public information, and in the worst case, I could only verify it byte by byte.
+
+Finally, the data goes through noise filtering, smoothing, and G-force effect synthesis. This process is like tuning a real race car, to make the platform's operation closer to the driver's real physical sensation, rather than just shaking a few times.
+
+After about 2 years of exploration, iteration, and optimization, I can finally feel the passion on the track at home.
