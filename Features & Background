@@ -14,6 +14,3 @@ What's more important is collecting game telemetry data as a data source, and so
 Finally, the data goes through noise filtering, smoothing, and G-force effect synthesis. This process is like tuning a real race car, to make the platform's operation closer to the driver's real physical sensation, rather than just shaking a few times.
 
 After about 2 years of exploration, iteration, and optimization, I can finally feel the passion on the track at home.
-
-A demo in Forza Horizon 5 showcasing the motion platform simulating vehicle dynamics and delivering authentic G-force feedback during jumps and rolls.
-https://github.com/Simuch-com/3DOF-Motion-Simulator/issues/1#issue-6830632211
